@@ -1,0 +1,41 @@
+# ========== Base ==========
+dir=/home/your-user/Downloads
+disk-cache=64M
+file-allocation=falloc
+continue=true
+max-concurrent-downloads=5
+
+# ========== Connection / Split ==========
+max-connection-per-server=8
+split=8
+min-split-size=10M
+
+# ========== Retry / Stability ==========
+max-tries=10
+retry-wait=5
+timeout=60
+
+# ========== Session ==========
+input-file=/home/your-user/.config/aria2/aria2.session
+save-session=/home/your-user/.config/aria2/aria2.session
+save-session-interval=60
+
+# ========== RPC ==========
+enable-rpc=true
+rpc-allow-origin-all=true
+rpc-listen-all=false
+rpc-listen-port=16800
+on-download-complete=/home/your-user/.local/bin/aria2-sort-download
+
+# ========== BitTorrent / Magnet ==========
+enable-dht=true
+enable-dht6=true
+bt-enable-lpd=false
+enable-peer-exchange=true
+bt-save-metadata=true
+bt-detach-seed-only=true
+seed-time=0
+
+# ========== Logging (optional) ==========
+# log=/home/your-user/.config/aria2/aria2.log
+# console-log-level=warn
